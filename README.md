@@ -11,9 +11,7 @@
 
 <a href="mailto:rakeshprabhuofficial@gmail.com"><img src="assets/button-email.webp" width="150" alt="Email Rakesh"></a> <a href="https://www.linkedin.com/in/rakesh-prabhu"><img src="assets/button-linkedin.webp" width="150" alt="Rakesh on LinkedIn"></a>
 
-[rakeshprabhuofficial@gmail.com](mailto:rakeshprabhuofficial@gmail.com) · [linkedin.com/in/rakesh-prabhu](https://www.linkedin.com/in/rakesh-prabhu) · Portfolio site coming soon
-
-<!-- When the portfolio is online, replace "Portfolio site coming soon" with a link to it. -->
+[rakeshprabhuofficial@gmail.com](mailto:rakeshprabhuofficial@gmail.com) · [linkedin.com/in/rakesh-prabhu](https://www.linkedin.com/in/rakesh-prabhu) · [Portfolio](https://rakeshprabhu-portfolio.vercel.app)
 
 ### Rapid fire
 
@@ -108,7 +106,7 @@ News and updates from crypto projects, gathered in one place.
 
 ### [PostBuild AI](https://postbuildai.com)
 
-**Live and free** · in early testing
+**Completed, in final testing** · live and free
 
 Turns a README into a launch kit: store screenshots, store text, a privacy policy, a landing page and a press kit. You bring your own AI key.
 
@@ -125,7 +123,7 @@ Turns a README into a launch kit: store screenshots, store text, a privacy polic
 
 ### Aftershock
 
-**Working Android build**
+**Completed, in final testing** · Android
 
 Feels speed breakers and potholes through the phone's motion sensors, and maps them.
 
@@ -140,7 +138,7 @@ Feels speed breakers and potholes through the phone's motion sensors, and maps t
 
 ### Lanternfall
 
-**Not public yet**
+**Completed, in final testing** · not public yet
 
 A four-player co-op game with South Indian shadow puppets.
 
@@ -170,7 +168,7 @@ A realistic single-player shooter for PC and Android.
 
 ### Afterloop
 
-**In development**
+**Completed, in final testing**
 
 A habit change app.
 
@@ -188,6 +186,14 @@ A habit change app.
 - **Mobile:** React Native, Expo, Kotlin, MapLibre
 - **Games:** Godot 4, WebRTC
 - **Shipping:** AWS, GitHub Actions, Linux
+
+## GitHub stats
+
+<img src="assets/stats.svg" width="400" alt="GitHub stats on 25 December 2026: 1 star, 6 commits in the last year, 1 pull request, 0 issues."> <img src="https://streak-stats.demolab.com/?user=Rakesh-dr0id&theme=react&date_format=M+j%5B%2C+Y%5D&card_height=200" width="400" alt="GitHub contribution streak, updated live.">
+
+<img src="assets/languages.svg" width="400" alt="Most used languages on GitHub: mainly JavaScript and TypeScript.">
+
+<sub>Stats and languages as of 25 December 2026. The streak card updates itself.</sub>
 
 ## Support me
 
