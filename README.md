@@ -1,42 +1,194 @@
-![👋 Hi, my name is Rakesh prabhu](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/desk-still.webp">
+  <img src="assets/desk.webp" width="1040" alt="A dark 3D desk scene at night. The monitor reads: Hi, I'm Rakesh Prabhu, senior software developer. A lantern, a phone and a field radio stand beside it.">
+</picture>
 
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        👋 Hi, my name is Rakesh prabhu
-      </h1>
-    </summary>
-  </ul>
-</div>
+# 👋 Hi, I'm Rakesh Prabhu
 
-**<h3 align="left">Connect with me:</h3>** 
-<p align="left"><a href="rakeshprabhuofficial@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.linkedin.com/in/rakesh-prabhu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://github.com/Rakesh-dr0id" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.codechef.com/users/rakesh_prabhu" target="_blank"><img src="https://img.shields.io/badge/Codechef-%23B92B27.svg?style=for-the-badge&&logo=Codechef&logoColor=white" height="28" style="margin-right: 4px"></a></p>
+**Senior software developer in Chennai, India.** I build web platforms for work, and apps and games for fun.
 
- **<h3 align="left">🚀 Passionate fullstack web developer, creating robust and scalable web applications. Skilled in both front-end and back-end technologies, with a keen eye for user experience and performance optimization.</h3>**
+### Connect with me
 
-**<h3 align="left">Rapid Fire</h3>**
+<a href="mailto:rakeshprabhuofficial@gmail.com"><img src="assets/button-email.webp" width="150" alt="Email Rakesh"></a> <a href="https://www.linkedin.com/in/rakesh-prabhu"><img src="assets/button-linkedin.webp" width="150" alt="Rakesh on LinkedIn"></a>
 
-- 💼 I'm currently working on: **💻 Developing a new crypto social media platform using React and Node.js**
-- 🌱 I'm currently learning: **📚 Exploring Blockchain**
-- 💬 Ask me about: **💡 JavaScript, React, React Native, Node.js, Firebase, MongoDB, and RESTful APIs**
-- ⚡ Fun fact: **🎢 I once debugged a issue while on a roller coaster!**
+[rakeshprabhuofficial@gmail.com](mailto:rakeshprabhuofficial@gmail.com) · [linkedin.com/in/rakesh-prabhu](https://www.linkedin.com/in/rakesh-prabhu) · Portfolio site coming soon
 
- **<h3 align="left">Skills</h3>**
+<!-- When the portfolio is online, replace "Portfolio site coming soon" with a link to it. -->
 
-<table style="width: 100%; border: 0px solid white;"><tr><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/JavaScript-F7DF1C?logo=javascript&logoColor=white" height="32" alt="JavaScript"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="32" alt="TypeScript"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="32" alt="React"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white" height="32" alt="Tailwind CSS"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Node.js-8CC84B?logo=node.js&logoColor=white" height="32" alt="Node.js"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" height="32" alt="Express"/></td></tr><tr><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white" height="32" alt="MongoDB"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB" height="32" alt="React Native"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Chart.js-FF6384?logo=chart.js&logoColor=white" height="32" alt="Chart.js"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=white" height="32" alt="Firebase"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white" height="32" alt="Postman"/></td><td style="text-align: center; border: 0px; padding: 12px;"><img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" height="32" alt="OpenAI"/></td></tr></table>
+### Rapid fire
 
- **<h3 align="left">GitHub Stats</h3>**
+- 💼 **At work:** an asset platform for Daimler India Commercial Vehicles, at InsighTek
+- 🛠️ **On the side:** two apps, two games and an AI launch tool
+- 💬 **Ask me about:** React, Next.js, Node.js, React Native and Godot
+- 🤖 **How I build my own projects:** with AI tools, mostly Claude Code. I decide what gets made, test it on my own phone and merge it.
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rakesh-dr0id&theme=react&hide_title=false&hide_rank=false&show_icons=false&include_all_commits=false&count_private=true&line_height=23" alt="GitHub stats Card" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=Rakesh-dr0id&theme=react&hide_border=false&date_format=M+j%5B%2C+Y%5D&mode=daily&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&card_height=200" alt="GitHub streak Card" />
-</p>
+## Professional projects
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=Rakesh-dr0id&theme=react&hide_title=false&layout=compact&langs_count=6&hide_progress=false&card_width=400" alt="GitHub top-langs Card" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/insightek-still.webp">
+  <img src="assets/insightek.webp" align="left" width="400" alt="3D render of a plain delivery truck with a thin frame of light scanning along it.">
+</picture>
 
- **<h3 align="left">Support Me</h3>**
+### InsighTek
 
-<p align="left"><a href="https://paypal.me/rakeshprabhuoffice@yahoo.com" target="_blank"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" height="36" style="margin-right: 4px"></a></p>
+**Senior Software Developer** · April 2026 to now
+
+An asset platform for Daimler India Commercial Vehicles.
+
+`Next.js` `React` `Node.js` `PostgreSQL` `Linux`
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/kubernetikos-still.webp">
+  <img src="assets/kubernetikos.webp" align="left" width="400" alt="3D render of a dark server rack with blinking status lights.">
+</picture>
+
+### Kubernetikos Infosec
+
+**Full-stack Developer** · October 2024 to February 2026
+
+Node.js and Express APIs on MongoDB, with GitHub Actions and AWS.
+
+`Node.js` `Express` `MongoDB` `GitHub Actions` `AWS`
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/throughbit-still.webp">
+  <img src="assets/throughbit.webp" align="left" width="400" alt="3D render of a floating app window with interface panels lifting off it.">
+</picture>
+
+### Throughbit
+
+**Front-end Engineer** · March 2023 to September 2024
+
+Web interfaces in React and TypeScript.
+
+`React` `TypeScript`
+
+<br clear="both">
+
+<a href="https://www.hotspotting.com.au"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hotspotting-still.webp">
+  <img src="assets/hotspotting.webp" align="left" width="400" alt="3D render of a small suburb at night with glowing map pins over three streets. Opens hotspotting.com.au.">
+</picture></a>
+
+### [Hotspotting](https://www.hotspotting.com.au)
+
+**Public work site**
+
+Property market research and reports for Australia.
+
+**[Visit hotspotting.com.au →](https://www.hotspotting.com.au)**
+
+<br clear="both">
+
+<a href="https://coindiary.com"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/coindiary-still.webp">
+  <img src="assets/coindiary.webp" align="left" width="400" alt="3D render of a gold coin turning above a closed diary. Opens coindiary.com.">
+</picture></a>
+
+### [CoinDiary](https://coindiary.com)
+
+**Public work site**
+
+News and updates from crypto projects, gathered in one place.
+
+**[Visit coindiary.com →](https://coindiary.com)**
+
+<br clear="both">
+
+## Personal projects
+
+<a href="https://postbuildai.com"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/postbuild-ai-still.webp">
+  <img src="assets/postbuild-ai.webp" align="left" width="400" alt="3D render of a README page branching into a screenshot, a privacy shield, a web page and a text sheet. Opens postbuildai.com.">
+</picture></a>
+
+### [PostBuild AI](https://postbuildai.com)
+
+**Live and free** · in early testing
+
+Turns a README into a launch kit: store screenshots, store text, a privacy policy, a landing page and a press kit. You bring your own AI key.
+
+`Next.js` `TypeScript` `Supabase`
+
+**[Try it at postbuildai.com →](https://postbuildai.com)**
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/aftershock-still.webp">
+  <img src="assets/aftershock.webp" align="left" width="400" alt="3D render of a phone standing by a striped speed breaker, with a map and a vibration trace on its screen.">
+</picture>
+
+### Aftershock
+
+**Working Android build**
+
+Feels speed breakers and potholes through the phone's motion sensors, and maps them.
+
+`React Native` `Expo` `Kotlin` `MapLibre`
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/lanternfall-still.webp">
+  <img src="assets/lanternfall.webp" align="left" width="400" alt="3D render of a brass lantern in front of a lit screen with four shadow puppets.">
+</picture>
+
+### Lanternfall
+
+**Not public yet**
+
+A four-player co-op game with South Indian shadow puppets.
+
+`Godot 4` `WebRTC`
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/deadsignal-still.webp">
+  <img src="assets/deadsignal.webp" align="left" width="400" alt="3D render of an old green field radio with a red signal moving across its display.">
+</picture>
+
+### Deadsignal
+
+**In development** · working title
+
+A realistic single-player shooter for PC and Android.
+
+`Godot 4`
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/afterloop-still.webp">
+  <img src="assets/afterloop.webp" align="left" width="400" alt="3D render of a polished steel ring with a light running around it.">
+</picture>
+
+### Afterloop
+
+**In development**
+
+A habit change app.
+
+<br clear="both">
+
+## Skills
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/skills-still.webp">
+  <img src="assets/skills.webp" width="900" alt="3D keycaps, one for each tool in the list below.">
+</picture>
+
+- **Web:** TypeScript, React, Next.js
+- **Server and data:** Node.js, Express, PostgreSQL, MongoDB, Supabase
+- **Mobile:** React Native, Expo, Kotlin, MapLibre
+- **Games:** Godot 4, WebRTC
+- **Shipping:** AWS, GitHub Actions, Linux
+
+## Support me
+
+<a href="https://paypal.me/rakeshprabhuoffice@yahoo.com"><img src="assets/button-paypal.webp" width="150" alt="Support Rakesh on PayPal"></a>
