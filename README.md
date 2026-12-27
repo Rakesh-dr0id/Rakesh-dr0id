@@ -189,11 +189,9 @@ A habit change app.
 
 ## GitHub stats
 
-<img src="assets/stats.svg" width="400" alt="GitHub stats on 25 December 2026: 1 star, 6 commits in the last year, 1 pull request, 0 issues."> <img src="https://streak-stats.demolab.com/?user=Rakesh-dr0id&theme=react&date_format=M+j%5B%2C+Y%5D&card_height=200" width="400" alt="GitHub contribution streak, updated live.">
+<img src="assets/stats.svg" width="400" alt="GitHub stats on 25 December 2026: 1 star, 6 commits in the last year, 1 pull request, 0 issues."> <img src="assets/languages.svg" width="400" alt="Most used languages on GitHub: mainly JavaScript and TypeScript.">
 
-<img src="assets/languages.svg" width="400" alt="Most used languages on GitHub: mainly JavaScript and TypeScript.">
-
-<sub>Stats and languages as of 25 December 2026. The streak card updates itself.</sub>
+<sub>As of 25 December 2026.</sub>
 
 ## Support me
 
