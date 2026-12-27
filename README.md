@@ -194,9 +194,9 @@ A habit change app.
   <img src="assets/calendar.svg" width="812" alt="Calendar of GitHub contributions over the last year. Green raised squares mark active days.">
 </picture>
 
-<img src="assets/stats.svg" width="400" alt="GitHub stats on 25 December 2026: 1 star, 6 commits in the last year, 1 pull request, 0 issues."> <img src="assets/languages.svg" width="400" alt="Most used languages on GitHub: mainly JavaScript and TypeScript.">
+<img src="assets/languages.svg" width="400" alt="Most used languages on GitHub: mainly JavaScript and TypeScript.">
 
-<sub>The calendar updates itself. The two cards are as of 25 December 2026.</sub>
+<sub>The calendar updates itself. Languages are as of 25 December 2026.</sub>
 
 ## Support me
 
