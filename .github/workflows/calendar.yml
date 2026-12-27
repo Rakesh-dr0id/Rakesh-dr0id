@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }} # newest commit, so a re-run can still save
       - run: node scripts/calendar.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
