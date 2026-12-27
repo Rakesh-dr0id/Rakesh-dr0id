@@ -1,0 +1,36 @@
+name: Contribution calendar
+
+# Redraws the calendar on the profile and saves it only when it changed.
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/calendar.mjs
+      - .github/workflows/calendar.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendar-${{ github.ref }}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - run: node scripts/calendar.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+      - name: Save if changed
+        run: |
+          git add assets/calendar.svg assets/calendar-phone.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update contribution calendar'
+          git push
